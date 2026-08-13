@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 980" width="780" height="980">
+  <defs>
+    <style>
+      :root {
+        --surface: #FFFFFF;
+        --surface-muted: #F0F0F5;
+        --text: #1A1A2E;
+        --text-muted: #6B7280;
+        --border: #CBD5E1;
+        --brand: #4F46E5;
+        --brand-soft: #EEF2FF;
+        --brand-text: #3730A3;
+        --accent: #0D9488;
+        --accent-soft: #CCFBF1;
+        --accent-text: #115E59;
+        --include-color: #64748B;
+        --extend-color: #7C3AED;
+      }
+
+      .diagram-title {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        font-size: 22px;
+        font-weight: 700;
+        fill: #1A1A2E;
+        text-anchor: middle;
+      }
+      .diagram-subtitle {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        font-size: 13px;
+        fill: #6B7280;
+        text-anchor: middle;
+      }
+      .group-label {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        fill: #4F46E5;
+        text-anchor: start;
+      }
+      .actor-label {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        font-size: 14px;
+        font-weight: 600;
+        fill: #1A1A2E;
+        text-anchor: middle;
+      }
+      .usecase-text {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        font-size: 12px;
+        fill: #1A1A2E;
+        text-anchor: middle;
+      }
+      .usecase-subtext {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        font-size: 10px;
+        fill: #6B7280;
+        text-anchor: middle;
+      }
+      .system-boundary {
+        fill: #FFFFFF;
+        stroke: #94A3B8;
+        stroke-width: 2;
+        rx: 16;
+      }
+      .usecase-ellipse {
+        fill: #FFFFFF;
+        stroke: #64748B;
+        stroke-width: 1.5;
+      }
+      .usecase-ellipse.primary {
+        fill: #EEF2FF;
+        stroke: #4F46E5;
+        stroke-width: 2;
+      }
+      .usecase-ellipse.secondary {
+        fill: #CCFBF1;
+        stroke: #0D9488;
+        stroke-width: 1.5;
+      }
+      .usecase-ellipse.included {
+        fill: #F8FAFC;
+        stroke: #94A3B8;
+        stroke-width: 1.2;
+      }
+      .actor-stickman { stroke: #1A1A2E; stroke-width: 2.5; stroke-linecap: round; fill: none; }
+      .actor-head { fill: #FFFFFF; stroke: #1A1A2E; stroke-width: 2.5; }
+      .association-line { stroke: #475569; stroke-width: 1.5; stroke-linecap: round; fill: none; }
+      .include-line { stroke: #64748B; stroke-width: 1.2; stroke-dasharray: 6 4; stroke-linecap: round; fill: none; }
+      .extend-line { stroke: #7C3AED; stroke-width: 1.3; stroke-dasharray: 6 4; stroke-linecap: round; fill: none; }
+      .include-label { font-family: "Segoe UI", system-ui, sans-serif; font-size: 10px; font-style: italic; fill: #64748B; }
+      .extend-label { font-family: "Segoe UI", system-ui, sans-serif; font-size: 10px; font-style: italic; fill: #7C3AED; }
+      .legend-box { fill: #F8FAFC; stroke: #CBD5E1; stroke-width: 1; rx: 8; }
+      .legend-title { font-family: "Segoe UI", system-ui, sans-serif; font-size: 12px; font-weight: 600; fill: #1A1A2E; }
+      .legend-item { font-family: "Segoe UI", system-ui, sans-serif; font-size: 11px; fill: #475569; }
+      .figure-caption { font-family: "Segoe UI", system-ui, sans-serif; font-size: 12px; font-weight: 600; fill: #475569; text-anchor: middle; font-style: italic; }
+    </style>
+    <marker id="arrow-include" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1 L7 4 L1 7 Z" fill="#64748B"/>
+    </marker>
+    <marker id="arrow-extend" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M1 1 L7 4 L1 7 Z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+
+  <rect width="780" height="980" fill="#FFFFFF"/>
+
+  <!-- Title -->
+  <text class="diagram-title" x="390" y="32">Use Case Diagram — Treibn</text>
+  <text class="diagram-subtitle" x="390" y="52">2.5D Cooperative Multiplayer Social Hub Game</text>
+
+  <!-- System Boundary -->
+  <rect class="system-boundary" x="110" y="70" width="600" height="830" rx="16"/>
+  <text class="group-label" x="130" y="96">Treibn Game System</text>
+
+  <!-- ========================================================= -->
+  <!-- ACTOR: Player (left) -->
+  <!-- ========================================================= -->
+  <g transform="translate(45, 380)">
+    <circle class="actor-head" cx="0" cy="0" r="12"/>
+    <line class="actor-stickman" x1="0" y1="12" x2="0" y2="40"/>
+    <line class="actor-stickman" x1="-14" y1="24" x2="14" y2="24"/>
+    <line class="actor-stickman" x1="0" y1="40" x2="-12" y2="62"/>
+    <line class="actor-stickman" x1="0" y1="40" x2="12" y2="62"/>
+  </g>
+  <text class="actor-label" x="45" y="465">Player</text>
+
+  <!-- ========================================================= -->
+  <!-- ACTOR: NPC (right) -->
+  <!-- ========================================================= -->
+  <g transform="translate(735, 580)">
+    <circle class="actor-head" cx="0" cy="0" r="12"/>
+    <line class="actor-stickman" x1="0" y1="12" x2="0" y2="40"/>
+    <line class="actor-stickman" x1="-14" y1="24" x2="14" y2="24"/>
+    <line class="actor-stickman" x1="0" y1="40" x2="-12" y2="62"/>
+    <line class="actor-stickman" x1="0" y1="40" x2="12" y2="62"/>
+  </g>
+  <text class="actor-label" x="735" y="665">NPC</text>
+
+  <!-- ========================================================= -->
+  <!-- ACTOR: Game System (bottom) -->
+  <!-- ========================================================= -->
+  <g transform="translate(390, 865)">
+    <circle class="actor-head" cx="0" cy="0" r="12" style="stroke-dasharray: 4 3;"/>
+    <line class="actor-stickman" x1="0" y1="12" x2="0" y2="40" style="stroke-dasharray: 4 3;"/>
+    <line class="actor-stickman" x1="-14" y1="24" x2="14" y2="24" style="stroke-dasharray: 4 3;"/>
+    <line class="actor-stickman" x1="0" y1="40" x2="-12" y2="62" style="stroke-dasharray: 4 3;"/>
+    <line class="actor-stickman" x1="0" y1="40" x2="12" y2="62" style="stroke-dasharray: 4 3;"/>
+  </g>
+  <text class="actor-label" x="390" y="950" style="font-style: italic;">Game System</text>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 1: Session & Networking (top) -->
+  <!-- ========================================================= -->
+  <text class="group-label" x="130" y="130">Session &amp; Networking</text>
+
+  <!-- Host Online Session (primary) -->
+  <ellipse class="usecase-ellipse primary" cx="240" cy="170" rx="90" ry="26"/>
+  <text class="usecase-text" x="240" y="166">Host Online Session</text>
+  <text class="usecase-subtext" x="240" y="182">Steam Lobby &amp; Server</text>
+
+  <!-- Start Server (included) -->
+  <ellipse class="usecase-ellipse included" cx="240" cy="230" rx="70" ry="20"/>
+  <text class="usecase-text" x="240" y="227" style="font-size: 11px;">Start Server</text>
+  <text class="usecase-subtext" x="240" y="240" style="font-size: 9px;">Mirror Networking</text>
+
+  <!-- include: Host -> Start Server -->
+  <path class="include-line" d="M 240 196 L 240 210" marker-end="url(#arrow-include)"/>
+  <text class="include-label" x="248" y="208">&laquo;include&raquo;</text>
+
+  <!-- Join Online Session -->
+  <ellipse class="usecase-ellipse primary" cx="440" cy="170" rx="90" ry="26"/>
+  <text class="usecase-text" x="440" y="166">Join Online Session</text>
+  <text class="usecase-subtext" x="440" y="182">Friend Invite / Browser</text>
+
+  <!-- Play Solo Mode -->
+  <ellipse class="usecase-ellipse" cx="620" cy="170" rx="75" ry="26"/>
+  <text class="usecase-text" x="620" y="166">Play Solo Mode</text>
+  <text class="usecase-subtext" x="620" y="182">Offline Single-player</text>
+
+  <!-- Configure Settings -->
+  <ellipse class="usecase-ellipse" cx="620" cy="235" rx="75" ry="22"/>
+  <text class="usecase-text" x="620" y="232">Configure Settings</text>
+  <text class="usecase-subtext" x="620" y="246">Audio, Graphics</text>
+
+  <!-- Player -> Session associations -->
+  <line class="association-line" x1="80" y1="180" x2="150" y2="170"/>
+  <line class="association-line" x1="80" y1="260" x2="350" y2="170"/>
+  <line class="association-line" x1="80" y1="310" x2="545" y2="170"/>
+  <line class="association-line" x1="80" y1="360" x2="545" y2="235"/>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 2: Hub World -->
+  <!-- ========================================================= -->
+  <text class="group-label" x="130" y="285">Hub World</text>
+
+  <!-- Explore Hub World -->
+  <ellipse class="usecase-ellipse primary" cx="240" cy="325" rx="90" ry="26"/>
+  <text class="usecase-text" x="240" y="322">Explore Hub World</text>
+  <text class="usecase-subtext" x="240" y="338">Third-person Camera</text>
+
+  <!-- Player Movement (included) -->
+  <ellipse class="usecase-ellipse included" cx="240" cy="385" rx="75" ry="20"/>
+  <text class="usecase-text" x="240" y="382" style="font-size: 11px;">Player Movement</text>
+  <text class="usecase-subtext" x="240" y="395" style="font-size: 9px;">Walk, Camera Follow</text>
+
+  <!-- include: Explore -> Movement -->
+  <path class="include-line" d="M 240 351 L 240 365" marker-end="url(#arrow-include)"/>
+  <text class="include-label" x="248" y="363">&laquo;include&raquo;</text>
+
+  <!-- Manage Inventory -->
+  <ellipse class="usecase-ellipse" cx="450" cy="320" rx="80" ry="26"/>
+  <text class="usecase-text" x="450" y="317">Manage Inventory</text>
+  <text class="usecase-subtext" x="450" y="333">Collect / Drop / Equip</text>
+
+  <!-- Enter / Exit Rooms -->
+  <ellipse class="usecase-ellipse" cx="625" cy="320" rx="80" ry="26"/>
+  <text class="usecase-text" x="625" y="317">Enter / Exit Rooms</text>
+  <text class="usecase-subtext" x="625" y="333">Teleport Doors</text>
+
+  <!-- Player -> Hub associations -->
+  <line class="association-line" x1="80" y1="400" x2="150" y2="325"/>
+  <line class="association-line" x1="80" y1="430" x2="370" y2="320"/>
+  <line class="association-line" x1="80" y1="460" x2="545" y2="320"/>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 3: Customization & Progression -->
+  <!-- ========================================================= -->
+  <text class="group-label" x="130" y="430">Customization &amp; Progression</text>
+
+  <!-- Customize Character -->
+  <ellipse class="usecase-ellipse primary" cx="240" cy="470" rx="90" ry="26"/>
+  <text class="usecase-text" x="240" y="467">Customize Character</text>
+  <text class="usecase-subtext" x="240" y="483">Wardrobe System</text>
+
+  <!-- Select Skin & Accessories (included) -->
+  <ellipse class="usecase-ellipse included" cx="240" cy="530" rx="80" ry="20"/>
+  <text class="usecase-text" x="240" y="527" style="font-size: 11px;">Select Skin &amp; Accessories</text>
+  <text class="usecase-subtext" x="240" y="540" style="font-size: 9px;">Hats, Glasses, Skins</text>
+
+  <!-- include: Customize -> Select Skin -->
+  <path class="include-line" d="M 240 496 L 240 510" marker-end="url(#arrow-include)"/>
+  <text class="include-label" x="248" y="508">&laquo;include&raquo;</text>
+
+  <!-- Buy Cosmetics (extends Customize) -->
+  <ellipse class="usecase-ellipse secondary" cx="450" cy="465" rx="80" ry="26"/>
+  <text class="usecase-text" x="450" y="462">Buy Cosmetics</text>
+  <text class="usecase-subtext" x="450" y="478">Shop with Coins</text>
+
+  <!-- extend: Buy Cosmetics -> Customize Character (arrow from extension to base) -->
+  <path class="extend-line" d="M 370 465 Q 350 465 330 470" marker-end="url(#arrow-extend)"/>
+  <text class="extend-label" x="345" y="458">&laquo;extend&raquo;</text>
+
+  <!-- Earn Currency -->
+  <ellipse class="usecase-ellipse" cx="630" cy="465" rx="75" ry="26"/>
+  <text class="usecase-text" x="630" y="462">Earn Currency</text>
+  <text class="usecase-subtext" x="630" y="478">Mini-game Rewards</text>
+
+  <!-- Player -> Customization associations -->
+  <line class="association-line" x1="80" y1="480" x2="150" y2="470"/>
+  <line class="association-line" x1="80" y1="510" x2="370" y2="465"/>
+  <line class="association-line" x1="80" y1="540" x2="555" y2="465"/>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 4: Mini-Games -->
+  <!-- ========================================================= -->
+  <text class="group-label" x="130" y="580">Mini-Games</text>
+
+  <!-- Play Claw Machine -->
+  <ellipse class="usecase-ellipse" cx="220" cy="620" rx="80" ry="26"/>
+  <text class="usecase-text" x="220" y="617">Play Claw Machine</text>
+  <text class="usecase-subtext" x="220" y="633">Win Prizes &amp; Coins</text>
+
+  <!-- Play Chess (base) -->
+  <ellipse class="usecase-ellipse" cx="440" cy="615" rx="75" ry="26"/>
+  <text class="usecase-text" x="440" y="612">Play Chess</text>
+  <text class="usecase-subtext" x="440" y="628">PvP / vs AI</text>
+
+  <!-- vs AI Mode (extends Chess) -->
+  <ellipse class="usecase-ellipse" cx="635" cy="590" rx="70" ry="22"/>
+  <text class="usecase-text" x="635" y="587">vs AI Mode</text>
+  <text class="usecase-subtext" x="635" y="601">Earns Coins</text>
+
+  <!-- Online PvP Mode (extends Chess) -->
+  <ellipse class="usecase-ellipse" cx="635" cy="640" rx="70" ry="22"/>
+  <text class="usecase-text" x="635" y="637">Online PvP Mode</text>
+  <text class="usecase-subtext" x="635" y="651">No Rewards</text>
+
+  <!-- extend: vs AI -> Chess (arrow from extending use case to base) -->
+  <path class="extend-line" d="M 565 585 Q 530 595 515 605" marker-end="url(#arrow-extend)"/>
+  <text class="extend-label" x="535" y="588">&laquo;extend&raquo;</text>
+
+  <!-- extend: PvP -> Chess (arrow from extending use case to base) -->
+  <path class="extend-line" d="M 565 638 Q 530 630 515 622" marker-end="url(#arrow-extend)"/>
+  <text class="extend-label" x="535" y="648">&laquo;extend&raquo;</text>
+
+  <!-- Kraken's Kitchen (primary) -->
+  <ellipse class="usecase-ellipse primary" cx="420" cy="700" rx="105" ry="28"/>
+  <text class="usecase-text" x="420" y="695">Kraken's Kitchen</text>
+  <text class="usecase-subtext" x="420" y="712">Co-op Cooking + Boss Defense</text>
+
+  <!-- Cook Food (included) -->
+  <ellipse class="usecase-ellipse included" cx="260" cy="755" rx="65" ry="20"/>
+  <text class="usecase-text" x="260" y="752" style="font-size: 11px;">Cook Food</text>
+  <text class="usecase-subtext" x="260" y="765" style="font-size: 9px;">Prepare Recipes</text>
+
+  <!-- Defend Kraken Attack (included) -->
+  <ellipse class="usecase-ellipse included" cx="580" cy="755" rx="75" ry="20"/>
+  <text class="usecase-text" x="580" y="752" style="font-size: 11px;">Defend Kraken Attack</text>
+  <text class="usecase-subtext" x="580" y="765" style="font-size: 9px;">Cannons &amp; Dodge</text>
+
+  <!-- include: Kraken -> Cook Food -->
+  <path class="include-line" d="M 340 715 Q 310 735 295 740" marker-end="url(#arrow-include)"/>
+  <text class="include-label" x="310" y="730">&laquo;include&raquo;</text>
+
+  <!-- include: Kraken -> Defend -->
+  <path class="include-line" d="M 500 715 Q 530 735 545 740" marker-end="url(#arrow-include)"/>
+  <text class="include-label" x="520" y="730">&laquo;include&raquo;</text>
+
+  <!-- Player -> Mini-game associations -->
+  <line class="association-line" x1="80" y1="580" x2="140" y2="620"/>
+  <line class="association-line" x1="80" y1="610" x2="365" y2="615"/>
+  <line class="association-line" x1="80" y1="650" x2="315" y2="700"/>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 5: NPC Interactions (right) -->
+  <!-- ========================================================= -->
+  <text class="group-label" x="470" y="810">NPC Interactions</text>
+
+  <!-- Talk to NPC -->
+  <ellipse class="usecase-ellipse secondary" cx="560" cy="850" rx="85" ry="26"/>
+  <text class="usecase-text" x="560" y="847">Talk to NPC</text>
+  <text class="usecase-subtext" x="560" y="863">Branching Dialogue</text>
+
+  <!-- Dialogue Choices (included) -->
+  <ellipse class="usecase-ellipse included" cx="560" cy="900" rx="75" ry="20"/>
+  <text class="usecase-text" x="560" y="897" style="font-size: 11px;">Dialogue Choices</text>
+  <text class="usecase-subtext" x="560" y="910" style="font-size: 9px;">Branch &amp; Trigger</text>
+
+  <!-- include: Talk -> Dialogue Choices -->
+  <path class="include-line" d="M 560 876 L 560 880" marker-end="url(#arrow-include)"/>
+  <text class="include-label" x="568" y="882">&laquo;include&raquo;</text>
+
+  <!-- Operate Shop -->
+  <ellipse class="usecase-ellipse secondary" cx="690" cy="850" rx="70" ry="26"/>
+  <text class="usecase-text" x="690" y="847">Operate Shop</text>
+  <text class="usecase-subtext" x="690" y="863">Sell Cosmetics</text>
+
+  <!-- NPC -> Talk / Shop associations -->
+  <line class="association-line" x1="723" y1="620" x2="690" y2="824"/>
+  <line class="association-line" x1="723" y1="630" x2="620" y2="850"/>
+
+  <!-- Player -> Talk to NPC -->
+  <line class="association-line" x1="80" y1="700" x2="475" y2="850"/>
+
+  <!-- ========================================================= -->
+  <!-- SECTION 6: System Services (bottom left) -->
+  <!-- ========================================================= -->
+  <text class="group-label" x="130" y="810">System Services</text>
+
+  <!-- Steam Cloud Save -->
+  <ellipse class="usecase-ellipse" cx="220" cy="850" rx="80" ry="26"/>
+  <text class="usecase-text" x="220" y="847">Steam Cloud Save</text>
+  <text class="usecase-subtext" x="220" y="863">Persistent Profile</text>
+
+  <!-- Network Synchronization -->
+  <ellipse class="usecase-ellipse" cx="220" cy="905" rx="90" ry="22"/>
+  <text class="usecase-text" x="220" y="902">Network Synchronization</text>
+  <text class="usecase-subtext" x="220" y="916">Mirror + Steam Relay</text>
+
+  <!-- Game System -> service associations -->
+  <line class="association-line" x1="390" y1="865" x2="300" y2="850"/>
+  <line class="association-line" x1="390" y1="875" x2="300" y2="905"/>
+
+  <!-- ========================================================= -->
+  <!-- LEGEND -->
+  <!-- ========================================================= -->
+  <g transform="translate(130, 940)">
+    <rect class="legend-box" x="0" y="0" width="520" height="30" rx="8"/>
+    
+    <line x1="12" y1="15" x2="42" y2="15" style="stroke: #475569; stroke-width: 1.5;"/>
+    <text class="legend-item" x="50" y="19">Association</text>
+    
+    <line x1="120" y1="15" x2="150" y2="15" style="stroke: #64748B; stroke-width: 1.2; stroke-dasharray: 6 4;"/>
+    <polygon points="150,15 144,11 144,19" fill="#64748B"/>
+    <text class="legend-item" x="158" y="19">&laquo;include&raquo; (base → included)</text>
+    
+    <line x1="340" y1="15" x2="370" y2="15" style="stroke: #7C3AED; stroke-width: 1.3; stroke-dasharray: 6 4;"/>
+    <polygon points="370,15 364,11 364,19" fill="#7C3AED"/>
+    <text class="legend-item" x="378" y="19">&laquo;extend&raquo; (extension → base)</text>
+  </g>
+
+  <!-- Figure caption -->
+  <text class="figure-caption" x="390" y="968">Figure 5: Treibn Use Case Diagram</text>
+
+</svg>

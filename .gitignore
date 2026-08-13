@@ -1,0 +1,52 @@
+# Unity generated
+Assets/
+Library/
+Temp/
+Logs/
+obj/
+TempScripts/
+ProfilerCaptures/
+
+# Unity UserSettings (local editor prefs)
+UserSettings/
+
+# Build artifacts
+Builds/
+Build/
+DuckiDemo/
+
+# IDE
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+ExportedObj/
+
+# Plastic SCM
+.plastic/
+
+# Temp extract/debug folders
+unpacked/
+unpacked2/
+unpacked_debug/
+unpacked_final/
+unpacked_fix/
+unpacked_fix2/
+verify_unpacked/
+
+# Large files exceeding GitHub 100MB limit
+Assets/Model/train_interior for unity.fbx
+Assets/Model/train_interior for unity.fbx.meta
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Rider
+.idea/
+
+# Reconstructed archives (split parts are committed instead)
+Assets.zip
+DuckiDemo.zip

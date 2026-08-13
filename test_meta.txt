@@ -1,0 +1,7 @@
+fileFormatVersion: 2
+guid: a2209b63bc021f34fab8ce603d256faa
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
